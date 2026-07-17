@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EyeQ Auto Jobs - Privacy Policy</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Segoe UI,Tahoma,Geneva,Verdana,sans-serif;
+    background:#f4f7fb;
+    color:#333;
+    line-height:1.7;
+}
+
+.header{
+    background:linear-gradient(135deg,#0f172a,#2563eb);
+    color:#fff;
+    text-align:center;
+    padding:60px 20px;
+}
+
+.header h1{
+    font-size:42px;
+    margin-bottom:10px;
+}
+
+.header p{
+    font-size:18px;
+    opacity:.95;
+}
+
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:40px auto;
+}
+
+.card{
+    background:#fff;
+    border-radius:14px;
+    padding:35px;
+    margin-bottom:25px;
+    box-shadow:0 6px 22px rgba(0,0,0,.08);
+}
+
+.card h2{
+    color:#1d4ed8;
+    margin-bottom:15px;
+    border-left:5px solid #1d4ed8;
+    padding-left:12px;
+    font-size:28px;
+}
+
+.card ul{
+    margin-left:20px;
+}
+
+.card li{
+    margin-bottom:8px;
+}
+
+.info-box{
+    background:#e8f5e9;
+    border-left:5px solid #2e7d32;
+    padding:18px;
+    border-radius:8px;
+    margin-top:15px;
+}
+
+.warning-box{
+    background:#fff8e1;
+    border-left:5px solid #f59e0b;
+    padding:18px;
+    border-radius:8px;
+    margin-top:15px;
+}
+
+.footer{
+    background:#0f172a;
+    color:#fff;
+    text-align:center;
+    padding:25px;
+    margin-top:50px;
+}
+
+@media(max-width:768px){
+    .header h1{font-size:32px;}
+    .card{padding:25px;}
+    .card h2{font-size:24px;}
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="header">
+    <h1>EyeQ Auto Jobs</h1>
+    <p>Privacy Policy</p>
+    <p>Effective Date: July 17, 2026</p>
+</div>
+
+<div class="container">
+
+<div class="card">
+<h2>Introduction</h2>
+<p>
+EyeQ Auto Jobs is a job portal application designed for both Employers and Jobseekers. The app helps employers post jobs, manage applicants, and hire candidates, while jobseekers can search and apply for jobs, manage their profiles, and track application status.
+</p>
+</div>
+
+<div class="card">
+<h2>Who Can Use EyeQ Auto Jobs?</h2>
+<ul>
+<li>Employers</li>
+<li>Jobseekers</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>Employer Features</h2>
+<ul>
+<li>View Active Jobs</li>
+<li>View Job Applications</li>
+<li>View Shortlisted Candidates</li>
+<li>View Hired Candidates</li>
+<li>Edit Employer Profile</li>
+<li>Post New Jobs</li>
+<li>Check Job-wise Applicants</li>
+<li>Close or Deactivate Job Posts</li>
+<li>Add Candidates to Shortlist</li>
+<li>Schedule Interviews</li>
+<li>Change Candidate Status to Hired or Rejected</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>Jobseeker Features</h2>
+<ul>
+<li>View New Jobs</li>
+<li>View Applied Jobs</li>
+<li>View Shortlisted Jobs</li>
+<li>View Interview Schedules</li>
+<li>Receive Latest Updates</li>
+<li>Edit Profile (Personal Details, Work Experience, Education, Job Preferences, Skills, etc.)</li>
+<li>View All Open Jobs</li>
+<li>Apply for Jobs</li>
+<li>Withdraw Job Applications</li>
+<li>Save Jobs for Future</li>
+<li>View Complete Job Details</li>
+<li>View Candidate Matching Score based on Skills, Experience, Location, Salary, etc.</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>Biometric / Fingerprint Permission</h2>
+
+<div class="info-box">
+<strong>Biometric or Fingerprint permission is optional.</strong>
+</div>
+
+<p>
+If your device supports biometric authentication, the app may request permission to enable biometric or fingerprint login. This feature is completely optional and is only activated if the user chooses to enable it.
+</p>
+
+<p>
+EyeQ Auto Jobs does not store or collect your fingerprint or biometric data. Biometric authentication is handled securely by your device operating system.
+</p>
+
+</div>
+
+<div class="card">
+<h2>Information We Collect</h2>
+
+<div class="info-box">
+<strong>We do NOT collect personal information directly for selling or advertising purposes.</strong>
+</div>
+
+<p>
+The information entered by Employers and Jobseekers is used only for job portal functionality, including profile management, job posting, job applications, interview scheduling, and hiring processes.
+</p>
+
+</div>
+
+<div class="card">
+<h2>How Information Is Used</h2>
+<p>The information is used only for recruitment and employment-related purposes, including:</p>
+<ul>
+<li>Creating and managing user profiles</li>
+<li>Posting and managing job vacancies</li>
+<li>Applying for jobs</li>
+<li>Shortlisting candidates</li>
+<li>Scheduling interviews</li>
+<li>Updating hiring status</li>
+<li>Providing job recommendations and matching scores</li>
+<li>Sending application and interview updates</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>Data Sharing</h2>
+
+<div class="info-box">
+<p><strong>We never sell user data.</strong></p>
+<p><strong>We never share user data with advertisers.</strong></p>
+<p><strong>We never use user data for marketing purposes.</strong></p>
+</div>
+
+<p>
+Candidate information is visible only to the employer for jobs to which the candidate has applied, and employer information is visible to jobseekers through job postings.
+</p>
+
+</div>
+
+<div class="card">
+<h2>Data Security</h2>
+<p>
+We implement reasonable technical and administrative measures to protect user information against unauthorized access, alteration, disclosure, or misuse.
+</p>
+</div>
+
+<div class="card">
+<h2>Account Deletion</h2>
+
+<div class="warning-box">
+<p><strong>The application does not provide an account deletion option.</strong></p>
+</div>
+
+<p>
+Users can only log out from their account using the app. If account deletion or deactivation is required, users must contact the application administrator or support team.
+</p>
+
+</div>
+
+<div class="card">
+<h2>Third-Party Services</h2>
+<p>
+EyeQ Auto Jobs may use secure platform services required for authentication, notifications, and app functionality. These services are used only for operating the app and not for advertising purposes.
+</p>
+</div>
+
+<div class="card">
+<h2>Changes to this Privacy Policy</h2>
+<p>
+We may update this Privacy Policy from time to time. Any changes will be posted on this page with the updated effective date.
+</p>
+</div>
+
+<div class="card">
+<h2>Contact Us</h2>
+<p>If you have any questions regarding this Privacy Policy, please contact:</p>
+<p>
+<strong>EyeQ Auto Jobs Support</strong><br>
+Email: support@eyeqhr.com
+</p>
+</div>
+
+</div>
+
+<div class="footer">
+<p><strong>EyeQ Auto Jobs</strong></p>
+<p>© 2026 EyeQ Auto Jobs. All Rights Reserved.</p>
+</div>
+
+</body>
+</html>
